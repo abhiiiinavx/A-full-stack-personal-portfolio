@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" data-profile-name>Portfolio</a>
+      <nav aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Full-stack portfolio</p>
+          <h1 data-profile-heading>Building useful web products from interface to database.</h1>
+          <p data-profile-summary>
+            A responsive portfolio powered by a Node.js API and MongoDB-backed project data.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button ghost" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Profile snapshot">
+          <span>Available for</span>
+          <strong>Frontend, backend, and API projects</strong>
+          <p data-profile-location>India</p>
+        </aside>
+      </section>
+
+      <section class="section-shell" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects stored through the backend API</h2>
+        </div>
+        <div class="project-grid" data-projects>
+          <p class="loading">Loading projects...</p>
+        </div>
+      </section>
+
+      <section class="skills-band" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow">Toolkit</p>
+          <h2>Skills and technologies</h2>
+        </div>
+        <div class="skills-list" data-skills></div>
+      </section>
+
+      <section class="contact-layout" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Have a project in mind?</h2>
+          <p>
+            Send a quick note through the Express backend. In production, this route can be connected
+            to email, CRM, or database storage.
+          </p>
+        </div>
+        <form class="contact-form" data-contact-form>
+          <label>
+            Name
+            <input name="name" type="text" autocomplete="name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="button primary" type="submit">Send Message</button>
+          <p class="form-status" data-form-status role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <span data-footer-name>Portfolio</span>
+      <span>Built with HTML, CSS, JavaScript, Express, and MongoDB.</span>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

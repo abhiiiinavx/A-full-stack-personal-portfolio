@@ -1,0 +1,21 @@
+{
+  "name": "personal-portfolio-website-build-a-full",
+  "version": "1.0.0",
+  "description": "Full-stack personal portfolio with an Express API, MongoDB project storage, and responsive frontend.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "seed": "node server/seed.js"
+  },
+  "keywords": [],
+  "author": "Abhinav Pratap Singh",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.3"
+  }
+}

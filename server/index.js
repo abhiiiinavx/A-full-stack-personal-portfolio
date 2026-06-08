@@ -53,28 +53,37 @@ function normalizeProject(project) {
 }
 
 app.get("/api/profile", (req, res) => {
-  res.json({
-    name: process.env.PORTFOLIO_NAME || "Abhinav Pratap Singh",
-    role: process.env.PORTFOLIO_ROLE || "Full-stack Developer",
-    location: process.env.PORTFOLIO_LOCATION || "India",
-    summary:
-      process.env.PORTFOLIO_SUMMARY ||
-      "I build thoughtful web products with clean interfaces, reliable APIs, and practical database design.",
-    email: process.env.PORTFOLIO_EMAIL || "alex.parker@example.com",
-    skills: [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "React",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "REST APIs",
-      "Responsive UI",
-      "Deployment"
-    ]
-  });
+res.json({
+name: "Abhinav Pratap Singh",
+role: "Full Stack Developer | B.Tech CSE Student",
+location: "Lucknow, Uttar Pradesh, India",
+summary:
+"B.Tech Computer Science student at ABES Engineering College with strong skills in Data Structures & Algorithms, Full Stack Web Development, and problem-solving. Solved 500+ coding problems on CodeChef and built multiple projects including analytics dashboards and full-stack applications using React, Node.js, Express, and MongoDB.",
+email: "[abhinavaps285@gmail.com](mailto:abhinavaps285@gmail.com)",
+skills: [
+"C++",
+"Java",
+"Python",
+"HTML",
+"CSS",
+"JavaScript",
+"React.js",
+"Node.js",
+"Express.js",
+"MongoDB",
+"Git",
+"GitHub",
+"REST APIs",
+"Responsive Web Design",
+"Data Structures & Algorithms"
+],
+social: {
+github: "https://github.com/abhiiiinavx",
+linkedin: "https://www.linkedin.com/in/abhinavpratap285/"
+}
 });
+});
+
 
 app.get("/api/projects", async (req, res) => {
   try {

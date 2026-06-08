@@ -1,37 +1,37 @@
 const projects = [
-  {
-    title: "InsightBoard Analytics",
-    category: "Full-stack dashboard",
-    description:
-      "A responsive analytics workspace with live KPI cards, chart-ready data endpoints, and team-friendly project tracking.",
-    technologies: ["Node.js", "Express", "MongoDB", "Chart.js"],
-    liveUrl: "https://example.com/insightboard",
-    repoUrl: "https://github.com/example/insightboard",
-    featured: true,
-    year: 2026
-  },
-  {
-    title: "Campus Connect",
-    category: "Community platform",
-    description:
-      "A student events platform with searchable clubs, event registration flows, and admin-managed project listings.",
-    technologies: ["React", "Express", "MongoDB", "JWT"],
-    liveUrl: "https://example.com/campus-connect",
-    repoUrl: "https://github.com/example/campus-connect",
-    featured: true,
-    year: 2025
-  },
-  {
-    title: "TaskFlow API",
-    category: "Backend service",
-    description:
-      "A clean REST API for task automation with validation, reusable controllers, and deployment-ready environment configuration.",
-    technologies: ["Node.js", "Express", "Postman", "MongoDB"],
-    liveUrl: "https://example.com/taskflow-api",
-    repoUrl: "https://github.com/example/taskflow-api",
-    featured: false,
-    year: 2025
-  }
+{
+title: "Sales & Revenue Analysis Dashboard",
+category: "Data Analytics Dashboard",
+description:
+"An interactive dashboard that helps analyze sales and revenue data through KPIs, charts, filters, and CSV/Excel data imports. Designed to provide business insights and performance tracking in a simple visual format.",
+technologies: ["JavaScript", "HTML", "CSS", "Chart.js"],
+liveUrl: "https://abhiiiinavx.github.io/Sales-Revenue-Analysis-Dashboard/",
+repoUrl: "https://github.com/abhiiiinavx",
+featured: true,
+year: 2026
+},
+{
+title: "Gamified Learning Platform",
+category: "Full-Stack Web Application",
+description:
+"A learning platform that uses gamification techniques such as rewards, progress tracking, and interactive challenges to improve student engagement and learning outcomes.",
+technologies: ["React", "Node.js", "Express", "MongoDB"],
+liveUrl: "#",
+repoUrl: "https://github.com/abhiiiinavx",
+featured: true,
+year: 2026
+},
+{
+title: "Personal Portfolio Website",
+category: "Full-Stack Portfolio",
+description:
+"A responsive personal portfolio featuring projects, skills, contact forms, and backend APIs with MongoDB integration. Built to showcase development skills and professional achievements.",
+technologies: ["Node.js", "Express", "MongoDB", "JavaScript"],
+liveUrl: "https://a-full-stack-personal-portfolio.vercel.app/",
+repoUrl: "https://github.com/abhiiiinavx/A-full-stack-personal-portfolio",
+featured: true,
+year: 2026
+}
 ];
 
 module.exports = projects;
